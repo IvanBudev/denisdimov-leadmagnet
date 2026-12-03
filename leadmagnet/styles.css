@@ -392,3 +392,6 @@ h1,h2{text-wrap:balance}
   .hero-c .pill{font-size:15.5px}
   .vsl{max-width:1000px}
 }
+
+/* Видео: на телефон по-високо (1:1, центриран кадър), десктопът не се променя */
+@media (max-width:759px){.vsl{aspect-ratio:1/1}.vsl video{object-position:50% 50%}}
