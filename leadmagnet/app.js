@@ -20,7 +20,7 @@ var CONFIG = {
   SHOW_PAID_BOOK: false,                      // включва се в петък
   ENABLE_QUALIFIER: false,                     // въпрос за самоидентификация преди формата
   META_PIXEL_ID: '2216100808812654',
-  PRIVACY_URL: '/webinar/privacy.html',       // [ПОСТАВИ: потвърди финалния URL]
+  PRIVACY_URL: 'https://metodut-tq-goni.convertbuilder.com/politika-za-poveritelnost',       // [ПОСТАВИ: потвърди финалния URL]
   LEAD_EVENT_TIMEOUT_MS: 3000
 };
 
