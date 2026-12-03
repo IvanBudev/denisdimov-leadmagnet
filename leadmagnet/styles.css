@@ -354,7 +354,7 @@ h1,h2{text-wrap:balance}
 .hl{color:var(--red)}
 .hero-c h1{font-size:clamp(26px,6.6vw,46px);max-width:20em}
 
-.hero-c h1 .hl{display:block;white-space:nowrap;font-size:min(1em,5.3vw);margin-bottom:.35em}
+.hero-c h1 .hl{display:inline;color:var(--red)}
 
 /* Секция „Кой е Денис“ */
 .about{display:grid;gap:26px;align-items:center;max-width:900px;margin:0 auto}
@@ -382,3 +382,4 @@ h1,h2{text-wrap:balance}
 /* VSL видео */
 .vsl video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
 @media (min-width:760px){.vsl .vplay{width:92px;height:92px;margin:-46px 0 0 -46px}}
+.nw{white-space:nowrap}
