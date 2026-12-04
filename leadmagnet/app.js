@@ -19,7 +19,7 @@ var CONFIG = {
   PAID_BOOK_URL: '[ПОСТАВИ]',
   SHOW_PAID_BOOK: false,                      // включва се в петък
   ENABLE_QUALIFIER: false,                     // въпрос за самоидентификация преди формата
-  META_PIXEL_ID: '2216100808812654',
+  META_PIXEL_ID: '1008293798156260',
   PRIVACY_URL: 'https://metodut-tq-goni.convertbuilder.com/politika-za-poveritelnost',       // [ПОСТАВИ: потвърди финалния URL]
   LEAD_EVENT_TIMEOUT_MS: 3000
 };
