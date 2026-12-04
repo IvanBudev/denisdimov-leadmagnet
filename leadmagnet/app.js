@@ -275,7 +275,7 @@ function initVideoPlay() {
     var b = document.createElement('button');
     b.type = 'button'; b.className = 'vplay'; b.setAttribute('aria-label', 'Пусни видеото');
     item.appendChild(b);
-    b.addEventListener('click', function () { v.play(); });
+    b.addEventListener('click', function () { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); });
     v.addEventListener('play', function () {
       item.classList.add('is-playing');
       vids.forEach(function (o) { if (o !== v && !o.paused) o.pause(); });
