@@ -202,7 +202,8 @@ vaTrack('ab_page_view', { variant: AB_VARIANT });
   });
 
   // Snapshot testimonial-и — GitHub репо.
-  for (var i = 1; i <= TESTIMONIAL_COUNT; i++) {
+  for (var k = 0, i; k <= TESTIMONIAL_COUNT; k++) {
+    i = k === 0 ? 37 : k;
     (function (i) {
       addSlide(function (slide, idx) {
         var n = i < 10 ? '0' + i : '' + i;

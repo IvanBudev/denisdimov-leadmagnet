@@ -101,7 +101,7 @@ var TEXT_TESTIMONIALS = [
   }
 
   TEXT_TESTIMONIALS.forEach(addText);
-  for (var i = 1; i <= TESTIMONIAL_COUNT; i++) addImage(GH_BASE + 'messages/msg-' + pad(i) + '.jpg', false);
+  for (var k = 0, i; k <= TESTIMONIAL_COUNT; k++) { i = k === 0 ? 37 : k; addImage(GH_BASE + 'messages/msg-' + pad(i) + '.jpg', false); }
   show(0);
 
   // Автоматично добавя следващите msg-NN, ако са качени в репото.
@@ -110,7 +110,7 @@ var TEXT_TESTIMONIALS = [
     var im = new Image();
     im.onload = function () { addImage(src, true); probe(n + 1); };
     im.src = src;
-  })(TESTIMONIAL_COUNT + 1);
+  })(TESTIMONIAL_COUNT + 2);
 
   root.querySelector('.tt-prev').addEventListener('click', function () { show(idx - 1); vaTrack('testimonial_next', { dir: 'prev' }); });
   root.querySelector('.tt-next').addEventListener('click', function () { show(idx + 1); vaTrack('testimonial_next', { dir: 'next' }); });

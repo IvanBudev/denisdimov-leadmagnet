@@ -118,6 +118,7 @@ function initTestimonials() {
     img.onerror = function () { var k = slides.indexOf(slide); if (k === -1) return; slides.splice(k, 1); el.remove(); show(idx >= slides.length ? 0 : idx); };
     view.appendChild(el); slides.push(slide);
   }
+  addImage(GH_BASE + 'messages/msg-37.jpg');
   TEXT_TESTIMONIALS.forEach(addText);
   for (var i = 1; i <= TESTIMONIAL_COUNT; i++) addImage(GH_BASE + 'messages/msg-' + pad(i) + '.jpg');
   show(0);
